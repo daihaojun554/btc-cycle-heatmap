@@ -1,10 +1,10 @@
 {
   "armed": {
     "deep": true,
-    "buy": true,
+    "buy": false,
     "add": false,
     "entry": false
   },
-  "lastScore": 15.6,
-  "lastCheck": "2026-12-05T07:25:19.277Z"
+  "lastScore": 14.5,
+  "lastCheck": "2026-12-05T17:01:13.290Z"
 }
