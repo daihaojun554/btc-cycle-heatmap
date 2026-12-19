@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-19T04:54:05.617Z",
-  "tookMs": 5184,
+  "generatedAt": "2026-12-19T10:37:05.170Z",
+  "tookMs": 6870,
   "stale": false,
   "source": "kraken",
   "warnings": [],
   "halving": {
-    "height": 980749,
+    "height": 980783,
     "epoch": 1,
     "lastHalvingHeight": 840000,
     "lastHalvingDate": "2024-04-19",
     "nextHalvingHeight": 1050000,
     "nextHalvingEta": "2028-04-16",
-    "progressPct": 67.02,
-    "blocksRemaining": 69251,
-    "estimatedNow": "2026-12-22T10:10:00.000Z",
-    "fetchedAt": "2026-12-19T04:54:05.603Z"
+    "progressPct": 67.04,
+    "blocksRemaining": 69217,
+    "estimatedNow": "2026-12-22T15:50:00.000Z",
+    "fetchedAt": "2026-12-19T10:37:05.160Z"
   },
-  "spot": 46893.6,
+  "spot": 47019.5,
   "stats": {
     "weeks": 690,
     "from": "2013-10-03",
@@ -25,25 +25,25 @@
     "current": {
       "t": 1797465600000,
       "date": "2026-12-17",
-      "close": 46845.5,
-      "high": 47230,
+      "close": 46974,
+      "high": 47445.4,
       "low": 43772.8,
       "ath": 126198.1,
-      "drawdownPct": -62.88,
-      "mayer": 0.68,
-      "trendDeviation": 0.385,
-      "score": 17.1,
+      "drawdownPct": -62.78,
+      "mayer": 0.69,
+      "trendDeviation": 0.386,
+      "score": 17.2,
       "sinceAthWeeks": 63
     },
-    "currentScorePercentile": 18.7,
+    "currentScorePercentile": 18.8,
     "scoreScale": {
       "min": 3.2,
       "max": 93.4
     },
     "trendFit": {
-      "a": -14.603282551089954,
-      "b": 5.158527996904579,
-      "sd": 0.2737964747680913
+      "a": -14.603335640758818,
+      "b": 5.158543265363454,
+      "sd": 0.273793867475386
     }
   },
   "signals": [
@@ -192,7 +192,7 @@
       "ath": 269.4,
       "drawdownPct": -2.12,
       "mayer": null,
-      "trendDeviation": 1.904,
+      "trendDeviation": 1.905,
       "score": 79.2,
       "sinceAthWeeks": 0
     },
@@ -257,7 +257,7 @@
       "ath": 4000,
       "drawdownPct": -77.91,
       "mayer": null,
-      "trendDeviation": 5.766,
+      "trendDeviation": 5.767,
       "score": 53.3,
       "sinceAthWeeks": 4
     },
@@ -5145,7 +5145,7 @@
       "ath": 58339,
       "drawdownPct": -14.76,
       "mayer": 2.26,
-      "trendDeviation": 3.093,
+      "trendDeviation": 3.092,
       "score": 76.7,
       "sinceAthWeeks": 0
     },
@@ -6433,7 +6433,7 @@
       "drawdownPct": -70.03,
       "mayer": 1.06,
       "trendDeviation": 0.608,
-      "score": 23.2,
+      "score": 23.1,
       "sinceAthWeeks": 62
     },
     {
@@ -7447,7 +7447,7 @@
       "drawdownPct": -13.04,
       "mayer": 1.07,
       "trendDeviation": 1.117,
-      "score": 53.9,
+      "score": 53.8,
       "sinceAthWeeks": 17
     },
     {
@@ -9091,14 +9091,14 @@
     {
       "t": 1797465600000,
       "date": "2026-12-17",
-      "close": 46845.5,
-      "high": 47230,
+      "close": 46974,
+      "high": 47445.4,
       "low": 43772.8,
       "ath": 126198.1,
-      "drawdownPct": -62.88,
-      "mayer": 0.68,
-      "trendDeviation": 0.385,
-      "score": 17.1,
+      "drawdownPct": -62.78,
+      "mayer": 0.69,
+      "trendDeviation": 0.386,
+      "score": 17.2,
       "sinceAthWeeks": 63
     }
   ],
@@ -11371,11 +11371,11 @@
       "open": 61028.3,
       "high": 61147.1,
       "low": 40787.1,
-      "close": 46893.6,
+      "close": 47019.5,
       "isPartial": true,
       "days": 18,
       "prevClose": 61030.4,
-      "changePct": -23.16
+      "changePct": -22.96
     }
   ],
   "monthlyStats": {
@@ -11384,14 +11384,14 @@
     "to": "2026-12",
     "current": {
       "key": "2026-12",
-      "close": 46893.6,
+      "close": 47019.5,
       "prevClose": 61030.4,
-      "changePct": -23.16,
+      "changePct": -22.96,
       "isPartial": true,
       "high": 61147.1,
       "low": 40787.1,
       "days": 18,
-      "spot": 46893.6
+      "spot": 47019.5
     },
     "avgChange": 6.58,
     "upMonths": 83,
@@ -13208,8 +13208,8 @@
           "key": "2026-12",
           "year": 2026,
           "cycleYear": 2,
-          "price": 46893.6,
-          "norm": 45.9
+          "price": 47019.5,
+          "norm": 46.1
         }
       ],
       "yearSpans": [
@@ -13436,7 +13436,7 @@
         "phaseId": "fall",
         "phaseName": "下跌期",
         "monthInCycle": 24,
-        "normPrice": 45.9,
+        "normPrice": 46.1,
         "gain3m": null,
         "gain6m": null,
         "gain1y": null,
@@ -13524,9 +13524,9 @@
         "req": "低于 25",
         "op": "lt",
         "threshold": 25,
-        "value": 17.1,
+        "value": 17.2,
         "pass": true,
-        "gap": -7.9
+        "gap": -7.8
       },
       {
         "id": "phase",
@@ -13552,9 +13552,9 @@
         "req": "低于 -70%",
         "op": "lt",
         "threshold": -70,
-        "value": -62.88,
+        "value": -62.78,
         "pass": false,
-        "gap": 7.1
+        "gap": 7.2
       }
     ]
   },
@@ -13996,7 +13996,7 @@
           "score": 33.9,
           "drawdownPct": -42.4,
           "price": 72684.8,
-          "gain1y": -36
+          "gain1y": -35
         },
         {
           "date": "2026-04-02",
@@ -14020,7 +14020,7 @@
           "score": 28,
           "drawdownPct": -50.09,
           "price": 62984.6,
-          "gain1y": -26
+          "gain1y": -25
         },
         {
           "date": "2026-12-10",
@@ -14518,13 +14518,13 @@
       }
     ],
     "distance": {
-      "current": 17.1,
-      "price": 46893.6,
+      "current": 17.2,
+      "price": 47019.5,
       "reachedLevel": "add",
       "nextLevel": "buy",
-      "toNext": 2.1,
-      "toBuy": 2.1,
-      "toAlert": -7.9
+      "toNext": 2.2,
+      "toBuy": 2.2,
+      "toAlert": -7.8
     },
     "armed": {
       "deep": true,
@@ -14532,7 +14532,7 @@
       "add": false,
       "entry": false
     },
-    "lastCheck": "2026-12-19T04:54:06.343Z"
+    "lastCheck": "2026-12-19T10:37:05.682Z"
   },
   "backtest": {
     "months": 158,
@@ -15702,10 +15702,10 @@
   "dailyBrief": {
     "current": {
       "date": "2026-12-19",
-      "at": "2026-12-19T04:54:06.343Z",
-      "price": 46894,
-      "score": 17.1,
-      "drawdownPct": -62.88,
+      "at": "2026-12-19T10:37:05.683Z",
+      "price": 47020,
+      "score": 17.2,
+      "drawdownPct": -62.78,
       "mvrv": 0.919,
       "avgCost": 49761,
       "fng": 12,
@@ -15730,15 +15730,15 @@
     },
     "change": {
       "reasons": [
-        "评分 -24.4",
-        "价格 -44.2%",
+        "评分 -24.3",
+        "价格 -44.0%",
         "MVRV -0.69",
         "情绪 -59",
         "评分跨过 40 分线",
         "价格跨过 $80,000 线",
-        "距「历史级买点」仅剩 2.1 分"
+        "距「历史级买点」仅剩 2.2 分"
       ],
-      "gap": 2.1000000000000014
+      "gap": 2.1999999999999993
     }
   }
 }
