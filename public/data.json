@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-20T07:53:45.836Z",
-  "tookMs": 6956,
+  "generatedAt": "2026-12-20T14:19:57.129Z",
+  "tookMs": 5088,
   "stale": false,
   "source": "kraken",
   "warnings": [],
   "halving": {
-    "height": 980900,
+    "height": 980937,
     "epoch": 1,
     "lastHalvingHeight": 840000,
     "lastHalvingDate": "2024-04-19",
     "nextHalvingHeight": 1050000,
     "nextHalvingEta": "2028-04-16",
-    "progressPct": 67.1,
-    "blocksRemaining": 69100,
-    "estimatedNow": "2026-12-23T11:20:00.000Z",
-    "fetchedAt": "2026-12-20T07:53:45.828Z"
+    "progressPct": 67.11,
+    "blocksRemaining": 69063,
+    "estimatedNow": "2026-12-23T17:30:00.000Z",
+    "fetchedAt": "2026-12-20T14:19:57.113Z"
   },
-  "spot": 46573.4,
+  "spot": 46506.5,
   "stats": {
     "weeks": 690,
     "from": "2013-10-03",
@@ -25,11 +25,11 @@
     "current": {
       "t": 1797465600000,
       "date": "2026-12-17",
-      "close": 46538.2,
+      "close": 46466.6,
       "high": 47445.4,
       "low": 43772.8,
       "ath": 126198.1,
-      "drawdownPct": -63.12,
+      "drawdownPct": -63.18,
       "mayer": 0.68,
       "trendDeviation": 0.382,
       "score": 16.9,
@@ -41,9 +41,9 @@
       "max": 93.4
     },
     "trendFit": {
-      "a": -14.603154997471833,
-      "b": 5.158491312796082,
-      "sd": 0.2738027694547594
+      "a": -14.603125156876974,
+      "b": 5.158482730714009,
+      "sd": 0.273804248262027
     }
   },
   "signals": [
@@ -5522,7 +5522,7 @@
       "ath": 64900,
       "drawdownPct": -25.81,
       "mayer": 1.05,
-      "trendDeviation": 2.376,
+      "trendDeviation": 2.377,
       "score": 56.6,
       "sinceAthWeeks": 22
     },
@@ -8681,7 +8681,7 @@
       "ath": 126198.1,
       "drawdownPct": -37.17,
       "mayer": 0.96,
-      "trendDeviation": 0.779,
+      "trendDeviation": 0.78,
       "score": 38.6,
       "sinceAthWeeks": 31
     },
@@ -9091,11 +9091,11 @@
     {
       "t": 1797465600000,
       "date": "2026-12-17",
-      "close": 46538.2,
+      "close": 46466.6,
       "high": 47445.4,
       "low": 43772.8,
       "ath": 126198.1,
-      "drawdownPct": -63.12,
+      "drawdownPct": -63.18,
       "mayer": 0.68,
       "trendDeviation": 0.382,
       "score": 16.9,
@@ -11371,11 +11371,11 @@
       "open": 61028.3,
       "high": 61147.1,
       "low": 40787.1,
-      "close": 46573.4,
+      "close": 46506.5,
       "isPartial": true,
       "days": 19,
       "prevClose": 61030.4,
-      "changePct": -23.69
+      "changePct": -23.8
     }
   ],
   "monthlyStats": {
@@ -11384,16 +11384,16 @@
     "to": "2026-12",
     "current": {
       "key": "2026-12",
-      "close": 46573.4,
+      "close": 46506.5,
       "prevClose": 61030.4,
-      "changePct": -23.69,
+      "changePct": -23.8,
       "isPartial": true,
       "high": 61147.1,
       "low": 40787.1,
       "days": 19,
-      "spot": 46573.4
+      "spot": 46506.5
     },
-    "avgChange": 6.58,
+    "avgChange": 6.57,
     "upMonths": 83,
     "downMonths": 75,
     "winRate": 52.5,
@@ -13208,7 +13208,7 @@
           "key": "2026-12",
           "year": 2026,
           "cycleYear": 2,
-          "price": 46573.4,
+          "price": 46506.5,
           "norm": 45.6
         }
       ],
@@ -13552,9 +13552,9 @@
         "req": "低于 -70%",
         "op": "lt",
         "threshold": -70,
-        "value": -63.12,
+        "value": -63.18,
         "pass": false,
-        "gap": 6.9
+        "gap": 6.8
       }
     ]
   },
@@ -14060,7 +14060,7 @@
         "days": 5101,
         "from": "2013-01-01",
         "to": "2026-12-19",
-        "lagDays": 1
+        "lagDays": 2
       },
       "zones": [
         {
@@ -14519,7 +14519,7 @@
     ],
     "distance": {
       "current": 16.9,
-      "price": 46573.4,
+      "price": 46506.5,
       "reachedLevel": "add",
       "nextLevel": "buy",
       "toNext": 1.9,
@@ -14532,7 +14532,7 @@
       "add": false,
       "entry": false
     },
-    "lastCheck": "2026-12-20T07:53:46.757Z"
+    "lastCheck": "2026-12-20T14:19:57.871Z"
   },
   "backtest": {
     "months": 158,
@@ -15702,10 +15702,10 @@
   "dailyBrief": {
     "current": {
       "date": "2026-12-20",
-      "at": "2026-12-20T07:53:46.757Z",
-      "price": 46573,
+      "at": "2026-12-20T14:19:57.872Z",
+      "price": 46507,
       "score": 16.9,
-      "drawdownPct": -63.12,
+      "drawdownPct": -63.18,
       "mvrv": 0.946,
       "avgCost": 49757,
       "fng": 13,
