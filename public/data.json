@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-26T20:44:57.366Z",
-  "tookMs": 7686,
+  "generatedAt": "2026-12-27T00:32:22.482Z",
+  "tookMs": 7332,
   "stale": false,
   "source": "kraken",
   "warnings": [],
   "halving": {
-    "height": 981734,
+    "height": 981762,
     "epoch": 1,
     "lastHalvingHeight": 840000,
     "lastHalvingDate": "2024-04-19",
     "nextHalvingHeight": 1050000,
     "nextHalvingEta": "2028-04-16",
-    "progressPct": 67.49,
-    "blocksRemaining": 68266,
-    "estimatedNow": "2026-12-29T06:20:00.000Z",
-    "fetchedAt": "2026-12-26T20:44:57.357Z"
+    "progressPct": 67.51,
+    "blocksRemaining": 68238,
+    "estimatedNow": "2026-12-29T11:00:00.000Z",
+    "fetchedAt": "2026-12-27T00:32:22.470Z"
   },
-  "spot": 49449.7,
+  "spot": 49435.4,
   "stats": {
     "weeks": 691,
     "from": "2013-10-03",
@@ -25,12 +25,12 @@
     "current": {
       "t": 1798070400000,
       "date": "2026-12-24",
-      "close": 49398.3,
+      "close": 49381.3,
       "high": 51340,
       "low": 46858.8,
       "ath": 126198.1,
-      "drawdownPct": -60.86,
-      "mayer": 0.73,
+      "drawdownPct": -60.87,
+      "mayer": 0.72,
       "trendDeviation": 0.405,
       "score": 19,
       "sinceAthWeeks": 64
@@ -41,9 +41,9 @@
       "max": 93.4
     },
     "trendFit": {
-      "a": -14.585806054127982,
-      "b": 5.153502133339395,
-      "sd": 0.2740034956244579
+      "a": -14.585799398287143,
+      "b": 5.153500219262657,
+      "sd": 0.27400380538578406
     }
   },
   "signals": [
@@ -3221,7 +3221,7 @@
       "ath": 19660,
       "drawdownPct": -54.96,
       "mayer": 0.91,
-      "trendDeviation": 2.178,
+      "trendDeviation": 2.179,
       "score": 42,
       "sinceAthWeeks": 18
     },
@@ -5106,7 +5106,7 @@
       "ath": 41989,
       "drawdownPct": -10.28,
       "mayer": 2.08,
-      "trendDeviation": 2.405,
+      "trendDeviation": 2.406,
       "score": 74,
       "sinceAthWeeks": 3
     },
@@ -7979,7 +7979,7 @@
       "ath": 109112,
       "drawdownPct": -13.66,
       "mayer": 1.04,
-      "trendDeviation": 1.276,
+      "trendDeviation": 1.277,
       "score": 54.8,
       "sinceAthWeeks": 14
     },
@@ -9104,12 +9104,12 @@
     {
       "t": 1798070400000,
       "date": "2026-12-24",
-      "close": 49398.3,
+      "close": 49381.3,
       "high": 51340,
       "low": 46858.8,
       "ath": 126198.1,
-      "drawdownPct": -60.86,
-      "mayer": 0.73,
+      "drawdownPct": -60.87,
+      "mayer": 0.72,
       "trendDeviation": 0.405,
       "score": 19,
       "sinceAthWeeks": 64
@@ -11384,11 +11384,11 @@
       "open": 61028.3,
       "high": 61147.1,
       "low": 40787.1,
-      "close": 49449.7,
+      "close": 49435.4,
       "isPartial": true,
       "days": 26,
       "prevClose": 61030.4,
-      "changePct": -18.98
+      "changePct": -19
     }
   ],
   "monthlyStats": {
@@ -11397,14 +11397,14 @@
     "to": "2026-12",
     "current": {
       "key": "2026-12",
-      "close": 49449.7,
+      "close": 49435.4,
       "prevClose": 61030.4,
-      "changePct": -18.98,
+      "changePct": -19,
       "isPartial": true,
       "high": 61147.1,
       "low": 40787.1,
       "days": 26,
-      "spot": 49449.7
+      "spot": 49435.4
     },
     "avgChange": 6.61,
     "upMonths": 83,
@@ -13221,7 +13221,7 @@
           "key": "2026-12",
           "year": 2026,
           "cycleYear": 2,
-          "price": 49449.7,
+          "price": 49435.4,
           "norm": 48.4
         }
       ],
@@ -13565,7 +13565,7 @@
         "req": "低于 -70%",
         "op": "lt",
         "threshold": -70,
-        "value": -60.86,
+        "value": -60.87,
         "pass": false,
         "gap": 9.1
       }
@@ -13574,17 +13574,17 @@
   "sentiment": {
     "fearGreed": {
       "current": {
-        "t": 1798243200000,
-        "date": "2026-12-26",
-        "value": 15,
+        "t": 1798329600000,
+        "date": "2026-12-27",
+        "value": 16,
         "label": "极度恐惧",
         "zone": "extreme-fear",
         "zoneLabel": "极度恐惧",
         "color": "#39d353",
         "advice": "历史上这是买点区域，可以分批建仓"
       },
-      "percentile": 9,
-      "streak": 43,
+      "percentile": 10,
+      "streak": 44,
       "stats": {
         "min": 5,
         "max": 95,
@@ -13593,9 +13593,9 @@
         "p25": 26,
         "p75": 64,
         "p90": 75,
-        "days": 3247,
+        "days": 3248,
         "from": "2018-02-01",
-        "to": "2026-12-26"
+        "to": "2026-12-27"
       },
       "zones": [
         {
@@ -13604,7 +13604,7 @@
           "label": "极度恐惧",
           "color": "#39d353",
           "advice": "历史上这是买点区域，可以分批建仓",
-          "count": 392
+          "count": 393
         },
         {
           "max": 40,
@@ -13640,18 +13640,14 @@
         }
       ],
       "lastExtremeFear": {
-        "date": "2026-12-26",
-        "value": 15
+        "date": "2026-12-27",
+        "value": 16
       },
       "lastExtremeGreed": {
         "date": "2025-01-22",
         "value": 84
       },
       "recent": [
-        {
-          "date": "2026-11-27",
-          "value": 12
-        },
         {
           "date": "2026-11-28",
           "value": 10
@@ -13767,6 +13763,10 @@
         {
           "date": "2026-12-26",
           "value": 15
+        },
+        {
+          "date": "2026-12-27",
+          "value": 16
         }
       ]
     },
@@ -14532,7 +14532,7 @@
     ],
     "distance": {
       "current": 19,
-      "price": 49449.7,
+      "price": 49435.4,
       "reachedLevel": "add",
       "nextLevel": "buy",
       "toNext": 4,
@@ -14545,7 +14545,7 @@
       "add": false,
       "entry": false
     },
-    "lastCheck": "2026-12-26T20:44:57.854Z"
+    "lastCheck": "2026-12-27T00:32:23.260Z"
   },
   "backtest": {
     "months": 158,
@@ -15714,14 +15714,14 @@
   },
   "dailyBrief": {
     "current": {
-      "date": "2026-12-26",
-      "at": "2026-12-26T20:44:57.855Z",
-      "price": 49450,
+      "date": "2026-12-27",
+      "at": "2026-12-27T00:32:23.260Z",
+      "price": 49435,
       "score": 19,
-      "drawdownPct": -60.86,
+      "drawdownPct": -60.87,
       "mvrv": 1.009,
       "avgCost": 49446,
-      "fng": 15,
+      "fng": 16,
       "fngLabel": "极度恐惧",
       "phase": "下跌期",
       "cycleLabel": "2025-2028",
@@ -15746,11 +15746,13 @@
         "评分 -22.5",
         "价格 -41.1%",
         "MVRV -0.60",
-        "情绪 -56",
+        "情绪 -55",
         "评分跨过 40 分线",
         "价格跨过 $80,000 线"
       ],
       "gap": 4
-    }
+    },
+    "sent": true,
+    "sentAt": "2026-12-27T00:32:24.494Z"
   }
 }
